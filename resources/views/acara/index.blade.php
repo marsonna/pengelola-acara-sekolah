@@ -14,6 +14,13 @@
         <button type="submit">Cari</button>
     </form>
 
+    <select name="status" class="form-control">
+    <option value="">-- Pilih Status --</option>
+    <option value="aktif">Aktif</option>
+    <option value="nonaktif">Nonaktif</option>
+    <option value="pending">Pending</option>
+    </select>
+
     <table border="1" cellpadding="8" cellspacing="0">
         <tr>
             <th>ID</th>

@@ -5,8 +5,7 @@ namespace App\Http\Controllers;
 use Illuminate\Http\Request;
 use App\Models\Acara;
 
-class AcaraController extends Controller
-{
+class AcaraController extends Controller {
     public function index(Request $request) {
         $cari = $request->cari;
 
